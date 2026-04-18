@@ -1,0 +1,9 @@
+accuracy=0.947
+precision=0.200
+recall=0.429
+f1=0.273
+tp=6
+tn=562
+fp=24
+fn=8
+total_samples=600
